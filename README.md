@@ -74,3 +74,9 @@ Run `.venv/bin/python -B app/build_launcher.py` to build the [development launch
 ## Data boundaries
 
 This repository contains the application, SQL schemas, tests, documentation and the required Inbox registration source bundle. Keep databases, preferences, original research, model files, exports, backups and generated outputs outside version control. Inspect staged changes before committing. Database backups and original file backups are separate responsibilities.
+
+## Project information
+
+- [Build 29 changelog](CHANGELOG.md) and [project credits](AUTHORS.md)
+- [Privacy and storage](PRIVACY.md) and [security reporting](SECURITY.md)
+- [Model sources and licenses](MODEL-LICENSES.md) and [contributing](CONTRIBUTING.md)
