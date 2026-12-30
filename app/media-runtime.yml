@@ -1,0 +1,8 @@
+# Install separately from the archive's Python environment at its final path.
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.18
+  - tesseract=5.5.5
+  - ocrmypdf=17.15.1
+  - pypdfium2=5.13.0

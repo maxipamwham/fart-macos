@@ -1,0 +1,4 @@
+# Core archive packages tested with standalone CPython 3.13.18 on both Mac architectures.
+pillow==13.0.0
+pymupdf==1.28.2
+striprtf==0.0.35
